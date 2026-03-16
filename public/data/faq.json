@@ -1,0 +1,106 @@
+{
+    "categories": {
+        "revenue": [
+            {
+                "q": "What is SDE and why does it matter?",
+                "a": "Seller's Discretionary Earnings (SDE) is net income plus owner salary, benefits, and non-recurring expenses. It represents the total financial benefit to a working owner. Most businesses under $5M revenue are valued as a multiple of SDE (typically 2-4x). A higher SDE means a higher valuation."
+            },
+            {
+                "q": "What's the difference between SDE and EBITDA?",
+                "a": "SDE includes the owner's salary and benefits; EBITDA does not. SDE is used for owner-operated businesses where the buyer will replace the owner. EBITDA is used for larger businesses ($5M+ revenue) where professional management is in place. As your business grows, transitioning from SDE to EBITDA valuation signals maturity."
+            },
+            {
+                "q": "How do I increase my recurring revenue?",
+                "a": "Start by identifying customers who buy repeatedly and converting them to service agreements, maintenance contracts, or retainers. Even annual contracts count. Common models: subscription tiers, managed service agreements, equipment maintenance plans, consumable auto-replenishment. Aim for 30%+ of revenue as recurring within 12 months."
+            },
+            {
+                "q": "What is customer concentration and why does it matter?",
+                "a": "Customer concentration means a small number of clients represent a large portion of your revenue. If your top customer is >20% of revenue, most buyers and lenders see significant risk. The fix: diversify your customer base by pursuing new segments, geographies, or service lines."
+            },
+            {
+                "q": "What valuation multiples should I expect for my industry?",
+                "a": "Manufacturing: 3-5x SDE. Distribution: 2.5-4x SDE. Field Services (HVAC, electrical): 2-4x SDE. Professional Services: 2-3.5x SDE. Construction: 2-3x SDE. These ranges shift based on recurring revenue, growth rate, owner dependency, and financial cleanliness. Premium businesses can exceed these ranges significantly."
+            }
+        ],
+        "operations": [
+            {
+                "q": "How do I reduce owner dependency?",
+                "a": "Start by documenting your top 5 most repeated tasks. Hire or promote someone to own one functional area completely. Use Loom videos to create instant training. Build a centralized knowledge base (your 'Digital OS'). Set a goal: take 2 weeks off within 6 months. If you can't, that's your roadmap."
+            },
+            {
+                "q": "What is a Digital OS?",
+                "a": "A Digital OS is a connected system of tools that runs your business operations: CRM for customer management, project management hub for work tracking, centralized knowledge base for documentation, and automated workflows connecting them. It replaces tribal knowledge and spreadsheets with a single source of truth."
+            },
+            {
+                "q": "Where should I start with process documentation?",
+                "a": "Start with your 'bus factor' – the tasks only one person knows how to do. Document those first. Use simple formats: step-by-step checklists, short Loom videos, or flowcharts. Keep SOPs in a central, searchable location (not binders on a shelf). Good targets: client onboarding, quoting, invoicing, hiring."
+            },
+            {
+                "q": "What's the ROI of automation?",
+                "a": "Every hour of manual work eliminated saves ~$25-75/hour in labor cost. At 20 hours/week saved, that's $26K-78K/year. More importantly, that savings hits your bottom line directly – and at a 3x multiple, adds $78K-234K to your business valuation. Systems also reduce errors, speed up delivery, and scale without headcount."
+            },
+            {
+                "q": "How do I audit my current tech stack?",
+                "a": "List every tool your team uses daily. Map the data flows between them. Identify manual handoffs (copy-pasting between systems). Look for overlap (two tools doing the same thing). Check for 'shadow IT' – tools people use that aren't officially sanctioned. Priority fixes: eliminate manual data transfer, consolidate duplicate tools."
+            }
+        ],
+        "financial": [
+            {
+                "q": "What are add-backs and how do they affect valuation?",
+                "a": "Add-backs are personal or non-recurring expenses run through the business that get added back to earnings for valuation purposes. Common examples: owner salary above market rate, personal vehicles, family member salaries for no-show jobs, one-time legal fees. Clean add-backs with documentation increase buyer confidence and valuation."
+            },
+            {
+                "q": "How long should I have clean financials before selling?",
+                "a": "Minimum 2 years, ideally 3. Buyers want to see consistent trends, not a single good year. If your books are messy, start cleaning them now – the clock starts when you separate personal from business expenses and begin monthly closes."
+            },
+            {
+                "q": "Cash basis vs. accrual basis – which is better?",
+                "a": "Accrual basis is strongly preferred for any business being valued or financed. It recognizes revenue when earned and expenses when incurred, giving a more accurate picture of business health. Cash basis can be manipulated by timing payments. Switch to accrual if you haven't already."
+            },
+            {
+                "q": "What is a Quality of Earnings (QoE) report?",
+                "a": "A QoE is a financial due diligence report prepared by a CPA firm that validates your earnings, adjustments, and financial trends. It's the gold standard in M&A – having one done proactively signals confidence and speeds up deals. Cost: $15K-50K depending on complexity. ROI: often pays for itself in faster close and fewer re-trades."
+            },
+            {
+                "q": "How do I improve my profit margins?",
+                "a": "Audit your cost structure: materials, labor, overhead. Identify your most and least profitable services/products. Raise prices on underpriced offerings (most SMBs undercharge). Negotiate vendor terms. Automate manual processes. Target: 15-20% net margin for service businesses, 10-15% for manufacturing/distribution."
+            }
+        ],
+        "people": [
+            {
+                "q": "What is key-person risk?",
+                "a": "Key-person risk exists when your business depends heavily on one or a few individuals (often including the owner). If that person leaves, gets sick, or retires, the business suffers significantly. Buyers and lenders assess this carefully. Mitigation: cross-training, documented processes, management incentives, and succession planning."
+            },
+            {
+                "q": "How do I build a management team?",
+                "a": "Start by identifying 3-4 functional areas (sales, operations, finance, delivery). Promote or hire one leader per area. Give them clear KPIs and decision-making authority. Meet weekly for accountability. The goal: they run the daily business while you focus on strategy. Timeline: 12-24 months to build a functional team."
+            },
+            {
+                "q": "Should I use phantom stock or equity to retain key people?",
+                "a": "Phantom stock (or 'synthetic equity') gives key employees the financial upside of ownership without actual equity. It's simpler than real equity, avoids cap table complications, and aligns incentives for a future transaction. Common structures: vesting over 3-4 years, payout triggered by sale event. Consult an attorney for your specific situation."
+            },
+            {
+                "q": "How do I measure team productivity?",
+                "a": "Focus on output metrics, not input (hours at desk). Examples: revenue per employee, jobs completed per crew, customer satisfaction scores, cycle time, error rates. Build a simple dashboard visible to the whole team. What gets measured gets managed – but measure outcomes, not activity."
+            }
+        ],
+        "market": [
+            {
+                "q": "What makes a business defensible?",
+                "a": "Defensibility comes from competitive moats: proprietary IP or processes, long-term contracts, high switching costs, strong brand recognition, regulatory certifications, or network effects. The harder it is for a competitor to replicate your position, the more your business is worth."
+            },
+            {
+                "q": "How do I assess my competitive position?",
+                "a": "Ask yourself: Why do customers choose us over alternatives? What would a competitor need to invest to replicate our position? How long would it take? Are we growing market share or losing it? Document your competitive advantages explicitly – you'll need this for any valuation or transaction."
+            },
+            {
+                "q": "What is a buyer looking for in market position?",
+                "a": "Buyers want: proven demand (growing revenue), defensible position (hard to replicate), market tailwinds (growing industry), and scalability (can the model grow 3-5x?). For industrial businesses, geographic coverage, key customer relationships, and specialized capabilities are major differentiators."
+            },
+            {
+                "q": "How do I build brand value in an industrial business?",
+                "a": "Brand value in industrial markets comes from reputation, not marketing spend. Focus on: delivering consistently, getting testimonials and case studies, building a professional online presence, earning industry certifications, and becoming the 'known expert' in your niche. A strong reputation in a small market is worth more than weak recognition in a large one."
+            }
+        ]
+    }
+}

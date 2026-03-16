@@ -1,0 +1,202 @@
+/* Wizard Steps */
+.wizard-step {
+    margin-bottom: 28px
+}
+
+.wizard-step-header {
+    margin-bottom: 16px
+}
+
+.wizard-step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    font-family: var(--font-heading);
+    margin-bottom: 8px
+}
+
+.wizard-step-question {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px
+}
+
+.wizard-step-desc {
+    font-size: 13px;
+    color: var(--ink-3);
+    line-height: 1.5
+}
+
+.wizard-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px
+}
+
+.wizard-option {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-white);
+    text-align: left;
+    transition: all var(--transition);
+    cursor: pointer;
+    font-family: inherit
+}
+
+.wizard-option:hover {
+    border-color: var(--accent-mid);
+    background: var(--accent-light);
+    box-shadow: var(--shadow-sm)
+}
+
+.wizard-option.selected {
+    border-color: var(--accent);
+    background: var(--accent-light);
+    box-shadow: 0 0 0 2px rgba(45, 138, 110, 0.15)
+}
+
+.wizard-option-icon {
+    color: var(--ink-3);
+    margin-bottom: 4px
+}
+
+.wizard-option.selected .wizard-option-icon {
+    color: var(--accent)
+}
+
+.wizard-option-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink)
+}
+
+.wizard-option-desc {
+    font-size: 12px;
+    color: var(--ink-3);
+    line-height: 1.4
+}
+
+/* Results */
+.results-container {
+    margin-top: 24px;
+    padding: 28px;
+    border-radius: var(--radius-lg);
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    animation: fadeIn 0.4s var(--ease)
+}
+
+.results-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent-dark);
+    margin-bottom: 8px
+}
+
+.results-reasoning {
+    font-size: 14px;
+    color: var(--ink-2);
+    line-height: 1.6;
+    margin-bottom: 20px
+}
+
+.results-tips-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px
+}
+
+.results-tips {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px
+}
+
+.results-tips li {
+    position: relative;
+    padding: 8px 0 8px 20px;
+    font-size: 13px;
+    color: var(--ink-2);
+    line-height: 1.5;
+    border-bottom: 1px solid var(--border)
+}
+
+.results-tips li:last-child {
+    border-bottom: none
+}
+
+.results-tips li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 600
+}
+
+.results-cta {
+    padding: 20px;
+    background: var(--accent-light);
+    border-radius: var(--radius-md);
+    margin-bottom: 20px;
+    text-align: center
+}
+
+.results-cta-text {
+    font-size: 14px;
+    color: var(--ink-2);
+    margin-bottom: 12px
+}
+
+.results-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 24px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all var(--transition)
+}
+
+.results-cta-btn:hover {
+    background: var(--accent-dark);
+    text-decoration: none;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md)
+}
+
+.wizard-reset-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 18px;
+    border: 1px solid var(--border);
+    background: var(--bg-white);
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    color: var(--ink-3);
+    transition: all var(--transition)
+}
+
+.wizard-reset-btn:hover {
+    color: var(--ink);
+    border-color: var(--border-em);
+    background: var(--bg-subtle)
+}

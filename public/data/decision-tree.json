@@ -1,0 +1,501 @@
+{
+    "steps": [
+        {
+            "id": "business-type",
+            "domain": [
+                "revenue",
+                "operations",
+                "financial",
+                "people",
+                "market"
+            ],
+            "question": "What type of business do you operate?",
+            "description": "This helps us tailor recommendations to your industry.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "manufacturing",
+                    "label": "Manufacturing",
+                    "description": "Products, assembly, fabrication",
+                    "icon": "tool"
+                },
+                {
+                    "value": "distribution",
+                    "label": "Distribution",
+                    "description": "Wholesale, logistics, supply chain",
+                    "icon": "container"
+                },
+                {
+                    "value": "field-services",
+                    "label": "Field Services",
+                    "description": "HVAC, electrical, plumbing, trades",
+                    "icon": "briefcase"
+                },
+                {
+                    "value": "professional",
+                    "label": "Professional Services",
+                    "description": "Consulting, engineering, IT services",
+                    "icon": "monitor"
+                },
+                {
+                    "value": "construction",
+                    "label": "Construction",
+                    "description": "General contracting, specialty trades",
+                    "icon": "building"
+                },
+                {
+                    "value": "other",
+                    "label": "Other",
+                    "description": "Retail, food service, other industries",
+                    "icon": "grid"
+                }
+            ]
+        },
+        {
+            "id": "revenue-range",
+            "domain": [
+                "revenue",
+                "financial"
+            ],
+            "question": "What is your current annual revenue?",
+            "description": "Revenue size determines the buyer pool and valuation approach.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "under-1m",
+                    "label": "Under $1M",
+                    "description": "Early stage or lifestyle business",
+                    "icon": "dollar"
+                },
+                {
+                    "value": "1-3m",
+                    "label": "$1M - $3M",
+                    "description": "Established small business",
+                    "icon": "dollar"
+                },
+                {
+                    "value": "3-5m",
+                    "label": "$3M - $5M",
+                    "description": "Growing mid-size",
+                    "icon": "chart"
+                },
+                {
+                    "value": "5-10m",
+                    "label": "$5M - $10M",
+                    "description": "Mature mid-market",
+                    "icon": "chart"
+                },
+                {
+                    "value": "10-20m",
+                    "label": "$10M - $20M",
+                    "description": "Lower middle market",
+                    "icon": "chart"
+                },
+                {
+                    "value": "over-20m",
+                    "label": "Over $20M",
+                    "description": "Middle market",
+                    "icon": "building"
+                }
+            ]
+        },
+        {
+            "id": "owner-role",
+            "domain": [
+                "operations",
+                "people"
+            ],
+            "question": "How involved is the owner in daily operations?",
+            "description": "Owner dependency is the #1 factor that kills deals and limits growth.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "everything",
+                    "label": "I do everything",
+                    "description": "Sales, ops, finance – all me",
+                    "icon": "briefcase"
+                },
+                {
+                    "value": "key-functions",
+                    "label": "I handle key functions",
+                    "description": "Team covers some areas, but I'm critical",
+                    "icon": "tool"
+                },
+                {
+                    "value": "management",
+                    "label": "I manage the managers",
+                    "description": "Day-to-day runs without me for weeks",
+                    "icon": "monitor"
+                },
+                {
+                    "value": "strategic",
+                    "label": "Strategic only",
+                    "description": "Business operates independently",
+                    "icon": "shield"
+                }
+            ]
+        },
+        {
+            "id": "revenue-concentration",
+            "domain": [
+                "revenue",
+                "market"
+            ],
+            "question": "How concentrated is your revenue?",
+            "description": "Customer concentration is a major risk factor for buyers and lenders.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "single-customer",
+                    "label": "One customer > 50%",
+                    "description": "Extremely concentrated – high risk",
+                    "icon": "shield"
+                },
+                {
+                    "value": "top-3-heavy",
+                    "label": "Top 3 customers > 60%",
+                    "description": "Concentrated – moderate risk",
+                    "icon": "chart"
+                },
+                {
+                    "value": "diversified",
+                    "label": "No customer > 15%",
+                    "description": "Well diversified",
+                    "icon": "grid"
+                },
+                {
+                    "value": "highly-diversified",
+                    "label": "No customer > 5%",
+                    "description": "Fully diversified revenue base",
+                    "icon": "building"
+                }
+            ]
+        },
+        {
+            "id": "recurring-revenue",
+            "domain": [
+                "revenue"
+            ],
+            "question": "What percentage of your revenue is recurring or contracted?",
+            "description": "Recurring revenue is the single biggest valuation multiplier.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "none",
+                    "label": "0% – All project/one-time",
+                    "description": "Revenue resets to zero each period",
+                    "icon": "dollar"
+                },
+                {
+                    "value": "some",
+                    "label": "10-30% recurring",
+                    "description": "Some contracts or repeat customers",
+                    "icon": "chart"
+                },
+                {
+                    "value": "moderate",
+                    "label": "30-60% recurring",
+                    "description": "Solid recurring base",
+                    "icon": "chart"
+                },
+                {
+                    "value": "strong",
+                    "label": "60%+ recurring",
+                    "description": "Highly predictable revenue",
+                    "icon": "shield"
+                }
+            ]
+        },
+        {
+            "id": "systems-maturity",
+            "domain": [
+                "operations"
+            ],
+            "question": "How documented and systematized are your processes?",
+            "description": "Systems reduce owner dependency and increase operational efficiency.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "tribal",
+                    "label": "Tribal knowledge",
+                    "description": "It's all in people's heads",
+                    "icon": "briefcase"
+                },
+                {
+                    "value": "some-docs",
+                    "label": "Some documentation",
+                    "description": "Key processes documented, many gaps",
+                    "icon": "monitor"
+                },
+                {
+                    "value": "documented",
+                    "label": "Well documented",
+                    "description": "SOPs for most operations",
+                    "icon": "grid"
+                },
+                {
+                    "value": "automated",
+                    "label": "Automated & integrated",
+                    "description": "Digital systems run core workflows",
+                    "icon": "tool"
+                }
+            ]
+        },
+        {
+            "id": "financial-cleanliness",
+            "domain": [
+                "financial"
+            ],
+            "question": "How clean are your financials?",
+            "description": "Clean books = faster deals, higher valuations, and better lending terms.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "messy",
+                    "label": "Mixed personal & business",
+                    "description": "Lots of personal expenses, no formal books",
+                    "icon": "dollar"
+                },
+                {
+                    "value": "basic",
+                    "label": "Basic bookkeeping",
+                    "description": "QuickBooks, but lots of add-backs needed",
+                    "icon": "chart"
+                },
+                {
+                    "value": "clean",
+                    "label": "Clean accrual books",
+                    "description": "Monthly close, clear P&L and balance sheet",
+                    "icon": "monitor"
+                },
+                {
+                    "value": "audit-ready",
+                    "label": "Audit-ready",
+                    "description": "CPA-reviewed, clean financials, minimal add-backs",
+                    "icon": "shield"
+                }
+            ]
+        },
+        {
+            "id": "growth-goal",
+            "domain": [
+                "revenue",
+                "market"
+            ],
+            "question": "What's your primary objective?",
+            "description": "This shapes whether we focus on growth levers or exit readiness.",
+            "type": "single-select",
+            "options": [
+                {
+                    "value": "grow",
+                    "label": "Grow & scale",
+                    "description": "I want to build this business bigger",
+                    "icon": "chart"
+                },
+                {
+                    "value": "optimize",
+                    "label": "Optimize & enjoy",
+                    "description": "Run it better, work less, keep it",
+                    "icon": "tool"
+                },
+                {
+                    "value": "exit-3-5",
+                    "label": "Exit in 3-5 years",
+                    "description": "Positioning for a future sale",
+                    "icon": "briefcase"
+                },
+                {
+                    "value": "exit-soon",
+                    "label": "Exit within 1-2 years",
+                    "description": "Ready to sell, need to maximize value",
+                    "icon": "dollar"
+                }
+            ]
+        }
+    ],
+    "rules": [
+        {
+            "domain": [
+                "revenue"
+            ],
+            "conditions": {
+                "recurring-revenue": "strong",
+                "revenue-concentration": "diversified"
+            },
+            "name": "Strong Revenue Foundation",
+            "reasoning": "Your revenue profile is what buyers and lenders love: diversified customer base with strong recurring revenue. This positions you for premium valuations (3-5x SDE for service businesses, higher for recurring-heavy models).",
+            "tips": [
+                "Document your recurring revenue contracts – length, renewal rates, and churn metrics",
+                "Track your Net Revenue Retention rate – buyers will ask for this",
+                "Consider converting more project revenue to retainer or subscription models",
+                "Build a dashboard showing MRR/ARR trends – this is your most powerful negotiation tool"
+            ]
+        },
+        {
+            "domain": [
+                "revenue"
+            ],
+            "conditions": {
+                "recurring-revenue": "none"
+            },
+            "name": "Revenue Predictability Gap",
+            "reasoning": "Project-based revenue means you start from zero each period. This significantly limits valuation multiples and makes growth harder to finance. The good news: most industrial businesses can convert 20-30% of revenue to recurring within 12 months.",
+            "tips": [
+                "Identify which customers buy repeatedly – can you convert them to service agreements?",
+                "Consider maintenance contracts, retainers, or subscription tiers for your best customers",
+                "Even annual contracts count as recurring – start with 12-month commitments",
+                "Track your repeat customer rate as a leading indicator of recurring revenue potential"
+            ]
+        },
+        {
+            "domain": [
+                "revenue"
+            ],
+            "conditions": {
+                "revenue-concentration": "single-customer"
+            },
+            "name": "Critical Customer Concentration Risk",
+            "reasoning": "Having a single customer above 50% of revenue is a deal-killer for most buyers and a red flag for lenders. If that customer leaves, the business doesn't survive. This must be addressed before any transaction.",
+            "tips": [
+                "Diversify aggressively – treat any customer above 20% as a risk to reduce",
+                "Pursue new market segments or geographies to dilute concentration",
+                "Negotiate longer-term contracts with your top customer to reduce perceived risk",
+                "Document why the relationship is sticky (switching costs, integration, IP)"
+            ]
+        },
+        {
+            "domain": [
+                "operations"
+            ],
+            "conditions": {
+                "owner-role": "everything",
+                "systems-maturity": "tribal"
+            },
+            "name": "Owner-Dependent Operations",
+            "reasoning": "If you're doing everything and nothing is documented, you don't have a business – you have a job. This is the #1 value destroyer. The business can't run, grow, or sell without you.",
+            "tips": [
+                "Start with your top 5 most repeated tasks – document them this week",
+                "Hire or promote someone to own one functional area completely (start with operations or sales)",
+                "Record yourself doing key tasks – Loom videos become instant training material",
+                "Build a 'Digital OS' – centralized knowledge base, CRM, and project management hub",
+                "Set a goal: take 2 weeks off within 6 months. If you can't, that's your roadmap."
+            ]
+        },
+        {
+            "domain": [
+                "operations"
+            ],
+            "conditions": {
+                "systems-maturity": "automated"
+            },
+            "name": "Operationally Excellent",
+            "reasoning": "Automated, integrated systems are the hallmark of a well-run business. This dramatically reduces owner dependency, lowers error rates, and makes the business transferable. You're in the top 10% of SMBs.",
+            "tips": [
+                "Audit your automation stack for single points of failure – what breaks if Zapier goes down?",
+                "Document your tech stack and integrations for a potential buyer's technical due diligence",
+                "Consider building proprietary tools that become part of the business's intellectual property",
+                "Look for AI/LLM opportunities to further eliminate manual work"
+            ]
+        },
+        {
+            "domain": [
+                "financial"
+            ],
+            "conditions": {
+                "financial-cleanliness": "messy"
+            },
+            "name": "Financial Cleanup Needed",
+            "reasoning": "Mixed personal and business expenses make your business un-financeable and un-sellable. No buyer or lender will touch books they can't trust. This is fixable, but it takes 12-24 months of clean history.",
+            "tips": [
+                "Separate personal and business finances immediately – separate accounts, separate cards",
+                "Hire a bookkeeper to do monthly reconciliation and close",
+                "Identify and document all add-backs (personal expenses run through the business)",
+                "Start accrual-basis accounting if you're still on cash basis",
+                "Target: 24 months of clean, consistent financials before any transaction"
+            ]
+        },
+        {
+            "domain": [
+                "financial"
+            ],
+            "conditions": {
+                "financial-cleanliness": "audit-ready"
+            },
+            "name": "Audit-Ready Financials",
+            "reasoning": "Clean, CPA-reviewed financials are a competitive advantage. Buyers trust them, lenders fund faster, and deals close with fewer re-trades. You've done the hard work most owners skip.",
+            "tips": [
+                "Get a Quality of Earnings (QoE) report done proactively – it's the gold standard for M&A",
+                "Build a financial dashboard showing 3-year trends (revenue, margins, cash flow)",
+                "Prepare a clear add-back schedule with supporting documentation",
+                "Consider a tax efficiency review – maximize after-tax proceeds from any future transaction"
+            ]
+        },
+        {
+            "domain": [
+                "people"
+            ],
+            "conditions": {
+                "owner-role": "strategic"
+            },
+            "name": "Strong Management Team",
+            "reasoning": "A business that runs without the owner is worth significantly more – often 1-2x higher multiples. You've built the most valuable thing in SMB: a self-sustaining organization.",
+            "tips": [
+                "Formalize your management team with clear roles, KPIs, and compensation structures",
+                "Consider management equity or phantom stock to lock in key people through a transition",
+                "Document succession plans for each critical role",
+                "Ensure your management team has relationships with key customers, not just you"
+            ]
+        },
+        {
+            "domain": [
+                "people"
+            ],
+            "conditions": {
+                "owner-role": "everything"
+            },
+            "name": "Critical Owner Dependency",
+            "reasoning": "You are the business. Every customer relationship, every decision, every process runs through you. This caps your growth, destroys work-life balance, and makes the business worth its asset value, not its earnings.",
+            "tips": [
+                "Identify your first 'replacement hire' – the role where your absence causes the most damage",
+                "Start delegating ONE function completely this month (pick the easiest one first)",
+                "Build a management scorecard – what numbers would you watch if you weren't there?",
+                "Join an EOS or peer group to learn how other owners have made this transition",
+                "Calculate the cost of your time on low-value tasks – that's your automation budget"
+            ]
+        },
+        {
+            "domain": [
+                "market"
+            ],
+            "conditions": {
+                "revenue-concentration": "highly-diversified"
+            },
+            "name": "Strong Market Position",
+            "reasoning": "A highly diversified revenue base with no single customer dependency is rare in SMBs. This signals a strong market position with multiple demand channels.",
+            "tips": [
+                "Document your competitive advantages – what makes customers choose you over alternatives?",
+                "Build case studies and testimonials that demonstrate your market position",
+                "Track your win rate and average deal size over time",
+                "Consider building proprietary IP (software, processes, certifications) that deepens your moat"
+            ]
+        },
+        {
+            "domain": [
+                "revenue",
+                "operations",
+                "financial",
+                "people",
+                "market"
+            ],
+            "conditions": {},
+            "name": "General Business Health Assessment",
+            "reasoning": "Based on the information provided, here are tailored recommendations for improving your business efficiency and value.",
+            "tips": [
+                "Focus on the 3 highest-impact improvements first – don't try to fix everything at once",
+                "Document your processes – even basic SOPs create transferable value",
+                "Track your key metrics monthly – revenue, margins, cash flow, customer concentration",
+                "Build relationships with advisors (CPA, attorney, broker) before you need them"
+            ]
+        }
+    ]
+}

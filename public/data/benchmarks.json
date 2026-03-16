@@ -1,0 +1,119 @@
+{
+    "industries": {
+        "manufacturing": {
+            "label": "Manufacturing",
+            "sde_low": 3.0,
+            "sde_high": 5.0,
+            "ebitda_low": 4.0,
+            "ebitda_high": 7.0,
+            "typical_margin": 12
+        },
+        "distribution": {
+            "label": "Distribution",
+            "sde_low": 2.5,
+            "sde_high": 4.0,
+            "ebitda_low": 4.0,
+            "ebitda_high": 6.0,
+            "typical_margin": 8
+        },
+        "field-services": {
+            "label": "Field Services",
+            "sde_low": 2.0,
+            "sde_high": 4.0,
+            "ebitda_low": 3.5,
+            "ebitda_high": 6.0,
+            "typical_margin": 15
+        },
+        "professional": {
+            "label": "Professional Services",
+            "sde_low": 2.0,
+            "sde_high": 3.5,
+            "ebitda_low": 3.0,
+            "ebitda_high": 5.5,
+            "typical_margin": 20
+        },
+        "construction": {
+            "label": "Construction",
+            "sde_low": 2.0,
+            "sde_high": 3.0,
+            "ebitda_low": 3.0,
+            "ebitda_high": 5.0,
+            "typical_margin": 10
+        },
+        "other": {
+            "label": "Other / General",
+            "sde_low": 2.0,
+            "sde_high": 3.5,
+            "ebitda_low": 3.0,
+            "ebitda_high": 5.0,
+            "typical_margin": 12
+        }
+    },
+    "premiums": {
+        "recurring_revenue_60_plus": {
+            "label": "60%+ recurring revenue",
+            "multiplier_boost": 0.8
+        },
+        "recurring_revenue_30_60": {
+            "label": "30-60% recurring revenue",
+            "multiplier_boost": 0.4
+        },
+        "owner_independent": {
+            "label": "Owner-independent operations",
+            "multiplier_boost": 0.5
+        },
+        "strong_growth": {
+            "label": "20%+ annual growth",
+            "multiplier_boost": 0.5
+        },
+        "clean_financials": {
+            "label": "Audit-ready financials",
+            "multiplier_boost": 0.3
+        },
+        "diversified_revenue": {
+            "label": "No customer >15%",
+            "multiplier_boost": 0.3
+        }
+    },
+    "discounts": {
+        "owner_dependent": {
+            "label": "Owner does everything",
+            "multiplier_penalty": -0.8
+        },
+        "customer_concentrated": {
+            "label": "Single customer >50%",
+            "multiplier_penalty": -1.0
+        },
+        "messy_financials": {
+            "label": "Mixed personal/business",
+            "multiplier_penalty": -0.5
+        },
+        "no_recurring": {
+            "label": "No recurring revenue",
+            "multiplier_penalty": -0.3
+        },
+        "declining_revenue": {
+            "label": "Declining revenue trend",
+            "multiplier_penalty": -0.5
+        }
+    },
+    "tax_rates": {
+        "US": {
+            "federal_capital_gains": 20,
+            "state_avg": 5,
+            "label": "United States"
+        },
+        "CA": {
+            "federal_capital_gains": 16.5,
+            "provincial_avg": 7,
+            "label": "Canada"
+        }
+    },
+    "broker_commission": {
+        "under_1m": 10,
+        "1m_5m": 8,
+        "5m_10m": 6,
+        "over_10m": 4
+    },
+    "updated": "Q1 2026"
+}

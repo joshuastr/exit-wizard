@@ -1,0 +1,84 @@
+/* Knowledge Accordion */
+.knowledge-section {
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.knowledge-item {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-white);
+    overflow: hidden;
+    transition: all var(--transition)
+}
+
+.knowledge-item:hover {
+    border-color: var(--accent-mid)
+}
+
+.knowledge-item.open {
+    box-shadow: var(--shadow-sm)
+}
+
+.knowledge-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 16px 20px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    transition: background var(--transition);
+    gap: 12px
+}
+
+.knowledge-question:hover {
+    background: var(--bg-subtle)
+}
+
+.knowledge-item.open .knowledge-question {
+    background: var(--accent-light);
+    color: var(--accent-dark)
+}
+
+.knowledge-chevron {
+    flex-shrink: 0;
+    transition: transform 0.25s var(--ease);
+    color: var(--ink-3)
+}
+
+.knowledge-item.open .knowledge-chevron {
+    transform: rotate(180deg);
+    color: var(--accent)
+}
+
+.knowledge-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s var(--ease), padding 0.35s var(--ease)
+}
+
+.knowledge-item.open .knowledge-answer {
+    max-height: 500px;
+    padding: 0 20px 16px
+}
+
+.knowledge-answer p {
+    font-size: 13px;
+    color: var(--ink-2);
+    line-height: 1.7
+}
+
+.knowledge-empty {
+    padding: 40px;
+    text-align: center;
+    color: var(--ink-3);
+    font-size: 14px
+}

@@ -1,0 +1,220 @@
+{
+    "listings": [
+        {
+            "name": "Michael Torres",
+            "company": "Sunbelt Business Brokers",
+            "category": "broker",
+            "country": "US",
+            "state": "Texas",
+            "city": "Houston",
+            "description": "20+ years experience in industrial and manufacturing business sales. Specializes in $2M-$20M transactions.",
+            "website": "https://www.sunbeltnetwork.com",
+            "domains": [
+                "revenue",
+                "market",
+                "financial"
+            ]
+        },
+        {
+            "name": "Sarah Chen",
+            "company": "Transworld Business Advisors",
+            "category": "broker",
+            "country": "US",
+            "state": "California",
+            "city": "Los Angeles",
+            "description": "Full-service business brokerage specializing in service companies, franchises, and distribution.",
+            "website": "https://www.tworld.com",
+            "domains": [
+                "revenue",
+                "market",
+                "financial"
+            ]
+        },
+        {
+            "name": "David Olsen",
+            "company": "Murphy Business Sales",
+            "category": "broker",
+            "country": "US",
+            "state": "Florida",
+            "city": "Tampa",
+            "description": "National brokerage with deep expertise in manufacturing, construction, and field service businesses.",
+            "website": "https://www.murphybusiness.com",
+            "domains": [
+                "revenue",
+                "market",
+                "financial"
+            ]
+        },
+        {
+            "name": "Priya Sharma",
+            "company": "Robbinex",
+            "category": "broker",
+            "country": "CA",
+            "state": "Ontario",
+            "city": "Toronto",
+            "description": "Canada's leading M&A advisory for mid-market industrial businesses. $5M-$50M deal range.",
+            "website": "https://www.robbinex.com",
+            "domains": [
+                "revenue",
+                "market",
+                "financial"
+            ]
+        },
+        {
+            "name": "James Whitfield",
+            "company": "Whitfield & Associates",
+            "category": "attorney",
+            "country": "US",
+            "state": "Texas",
+            "city": "Dallas",
+            "description": "M&A transaction attorney. Handles purchase agreements, due diligence, and deal structuring for SMB sales.",
+            "website": null,
+            "domains": [
+                "financial",
+                "market"
+            ]
+        },
+        {
+            "name": "Laura Kim",
+            "company": "Kessler Collins",
+            "category": "attorney",
+            "country": "US",
+            "state": "New York",
+            "city": "New York",
+            "description": "Business transaction law firm specializing in asset sales, stock purchases, and earnout structuring.",
+            "website": null,
+            "domains": [
+                "financial",
+                "market"
+            ]
+        },
+        {
+            "name": "Robert Almeida",
+            "company": "McMillan LLP",
+            "category": "attorney",
+            "country": "CA",
+            "state": "British Columbia",
+            "city": "Vancouver",
+            "description": "Full-service business law firm with dedicated M&A practice for owner-operated businesses.",
+            "website": null,
+            "domains": [
+                "financial",
+                "market"
+            ]
+        },
+        {
+            "name": "Diana Marshall",
+            "company": "Exit Ready CPAs",
+            "category": "cpa",
+            "country": "US",
+            "state": "Illinois",
+            "city": "Chicago",
+            "description": "CPA firm specializing in Quality of Earnings reports, tax planning for business sales, and add-back documentation.",
+            "website": null,
+            "domains": [
+                "financial",
+                "revenue"
+            ]
+        },
+        {
+            "name": "Kevin Park",
+            "company": "BDO Canada",
+            "category": "cpa",
+            "country": "CA",
+            "state": "Alberta",
+            "city": "Calgary",
+            "description": "National accounting firm with dedicated SMB advisory practice. Valuation, tax planning, and QoE reports.",
+            "website": null,
+            "domains": [
+                "financial",
+                "revenue"
+            ]
+        },
+        {
+            "name": "Amy Lawson",
+            "company": "GreenVault Wealth",
+            "category": "wealth",
+            "country": "US",
+            "state": "Colorado",
+            "city": "Denver",
+            "description": "Post-sale wealth management for business owners. Investment planning, estate strategy, and tax-efficient asset structuring.",
+            "website": null,
+            "domains": [
+                "financial"
+            ]
+        },
+        {
+            "name": "Nathan Grant",
+            "company": "Richardson GMP",
+            "category": "wealth",
+            "country": "CA",
+            "state": "Ontario",
+            "city": "Toronto",
+            "description": "Wealth advisory for entrepreneurs and business owners pre- and post-transaction.",
+            "website": null,
+            "domains": [
+                "financial"
+            ]
+        },
+        {
+            "name": "Joshua Strub",
+            "company": "Joshua Strub Consulting",
+            "category": "consultant",
+            "country": "US",
+            "state": "Texas",
+            "city": "Houston",
+            "description": "Digital operations and custom software. Process automation, AI integration, and business systems that increase efficiency and valuation.",
+            "website": "https://www.joshuastrub.com/consulting",
+            "domains": [
+                "operations",
+                "revenue",
+                "financial",
+                "people",
+                "market"
+            ],
+            "featured": true
+        },
+        {
+            "name": "Marcus Rivera",
+            "company": "EOS Worldwide",
+            "category": "consultant",
+            "country": "US",
+            "state": "Michigan",
+            "city": "Detroit",
+            "description": "EOS Implementer helping leadership teams get traction with the Entrepreneurial Operating System.",
+            "website": "https://www.eosworldwide.com",
+            "domains": [
+                "operations",
+                "people"
+            ]
+        },
+        {
+            "name": "Heather Blake",
+            "company": "Lean Six Advisors",
+            "category": "consultant",
+            "country": "US",
+            "state": "Ohio",
+            "city": "Cleveland",
+            "description": "Lean and Six Sigma consulting for manufacturing and industrial operations. Process optimization and waste reduction.",
+            "website": null,
+            "domains": [
+                "operations"
+            ]
+        },
+        {
+            "name": "Tom McCallum",
+            "company": "Portage Advisory",
+            "category": "consultant",
+            "country": "CA",
+            "state": "Alberta",
+            "city": "Edmonton",
+            "description": "Business advisory for industrial companies. Strategic planning, exit readiness, and management team development.",
+            "website": null,
+            "domains": [
+                "operations",
+                "people",
+                "market"
+            ]
+        }
+    ]
+}
