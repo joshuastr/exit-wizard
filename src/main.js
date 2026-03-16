@@ -2,7 +2,7 @@ import { initWizard, renderWizard, resetWizard } from './wizard.js'
 import { initKnowledge, renderKnowledge } from './knowledge.js'
 import { initCalculator, renderCalculator } from './calculator.js'
 import { initScorecard } from './scorecard.js'
-import { initDirectory, renderDirectory } from './directory.js'
+
 
 let activeDomain = 'revenue'
 let activeCountry = 'US'
@@ -31,7 +31,7 @@ const tabContexts = {
     knowledge: { suffix: 'Knowledge Base', desc: 'Browse FAQs and guides covering business growth, operations, and valuation fundamentals.' },
     calculator: { suffix: 'Calculators', desc: 'Estimate your business valuation, efficiency ROI, and net proceeds from a transaction.' },
     scorecard: { suffix: 'Scorecard', desc: 'Rate 8 key value drivers to get your overall business health score and improvement roadmap.' },
-    directory: { suffix: 'Directory', desc: 'Find business brokers, consultants, CPAs, attorneys, and wealth managers.' }
+
 }
 let activeTab = 'advisor'
 
@@ -102,7 +102,6 @@ function refreshAllModules() {
     renderWizard(activeDomain, settings)
     renderKnowledge(activeDomain)
     renderCalculator(activeDomain, settings)
-    renderDirectory(activeDomain)
 }
 
 const BASE = import.meta.env.BASE_URL
@@ -116,17 +115,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     initTabs()
     initDomainSelector()
     initSettingsBar()
-    const [treeData, faqData, benchmarkData, directoryListings] = await Promise.all([
+    const [treeData, faqData, benchmarkData] = await Promise.all([
         loadJSON(`${BASE}data/decision-tree.json`),
         loadJSON(`${BASE}data/faq.json`),
         loadJSON(`${BASE}data/benchmarks.json`),
-        loadJSON(`${BASE}data/directory.json`),
     ])
     const settings = getSettings()
     initWizard(treeData, activeDomain)
     initKnowledge(faqData, activeDomain)
     initCalculator(benchmarkData, activeDomain, settings)
     initScorecard(benchmarkData)
-    initDirectory(directoryListings)
-    renderDirectory(activeDomain)
+
 })
